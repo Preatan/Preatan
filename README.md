@@ -1,6 +1,6 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=%3E+hey%2C+I'm+O%C4%9Fuz;%3E+building+gurulu.io;%3E+analytics+%C3%97+AI+%C3%97+attribution)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&pause=1000&color=00FF9C&center=true&vCenter=true&width=640&lines=%3E+hey%2C+I'm+O%C4%9Fuz;%3E+building+Cohold;%3E+agents+%C3%97+memory+%C3%97+measurement)
 
 </div>
 
@@ -11,26 +11,22 @@
 ```ts
 const oguz = {
   role: "Founder & Engineer",
-  building: ["gurulu.io", "primdb.com"],
-  focus: "event-based analytics, attribution, autonomous funnels",
-  stack: ["TypeScript", "Bun", "Hono", "Next.js", "ClickHouse", "Swift"],
-  philosophy: "AI-first, privacy-first, self-hosted infra"
+  building: ["Cohold"],
+  focus: "AI agents that remember, measured instead of guessed",
+  stack: ["TypeScript", "Python", "Claude Code", "Codex"],
+  rule: "unknown value is —, never 0"
 }
 ```
 
-### `current_focus`
+### `now`
 
-- 🧠 **Gurulu V2** — Reality Engine: observation → intent → self-healing funnels
-- 🔮 **PrimDB** — Preview + feedback → unified backend runtime
-- 📱 **Gurulu iOS SDK** — Privacy-first mobile analytics
-
-### `stats`
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Preatan&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C)
-![Streak](https://streak-stats.demolab.com?user=Preatan&theme=tokyonight&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C)
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Preatan&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF9C&layout=compact)
+- **[Cohold](https://getcohold.com)**: run every company's agents from one place, with shared memory
+- **[sifirdan-kit](https://github.com/Preatan/sifirdan-kit)**: start with AI from zero. Short rules, three-layer memory, a hidden-test method for agent teams (Turkish)
+- **[YouTube @grbuzoguz](https://www.youtube.com/@grbuzoguz)**: I build it live and publish the measurements, Turkish
 
 ### `connect`
 
-[![Website](https://img.shields.io/badge/gurulu.io-00FF9C?style=flat-square&logo=safari&logoColor=black)](https://gurulu.io)
+[![Cohold](https://img.shields.io/badge/getcohold.com-00FF9C?style=flat-square&logo=safari&logoColor=black)](https://getcohold.com)
+[![YouTube](https://img.shields.io/badge/@grbuzoguz-00FF9C?style=flat-square&logo=youtube&logoColor=black)](https://www.youtube.com/@grbuzoguz)
+[![X](https://img.shields.io/badge/@grbuzoguz-00FF9C?style=flat-square&logo=x&logoColor=black)](https://x.com/grbuzoguz)
 [![Email](https://img.shields.io/badge/management@monafy.com-00FF9C?style=flat-square&logo=protonmail&logoColor=black)](mailto:management@monafy.com)
